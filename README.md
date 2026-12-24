@@ -39,20 +39,6 @@
   </a>
 </p>
 
-### 🏆 Certificates
-
-
-<!-- แบบที่ 1: รายการข้อความ + ลิงก์ดูใบเซอร์ -->
-| หลักสูตร | ใบเซอร์ |
-| :--- | :--- |
-| 📜 **หลักสูตร Microcontroller** | [ดูใบเซอร์](https://drive.google.com/file/d/19xeVmTZB5o50pqWMeMkyhxLuthCADl6r/view?usp=sharing) |
-| 📜 **หลักสูตร Microcontroller (Arduino UNO Q AIoT&EdgeAI)** | [ดูใบเซอร์](https://drive.google.com/file/d/1Mi4hvMSjbiigj-UEJXCqVpp0ostf6nIA/view?usp=sharing) |
-| 📜 **หลักสูตร AI&Data Analytics (Machine Learning)** | [ดูใบเซอร์](https://drive.google.com/file/d/1s2OEs4JEidb3IFu72rA9YByOF3FuXKHh/view?usp=sharing) |
-| 📜 **หลักสูตร Engineering Fundamentale 1 (Flotronics)** | [ดูใบเซอร์](https://drive.google.com/file/d/1eJC60QXifyZbeYAD3L0yzhHR-iOE-6Ob/view?usp=sharing) |
-| 📜 **หลักสูตร Programming with C/C++** | [ดูใบเซอร์](https://drive.google.com/file/d/1BKoXVito-woXBTH_0qCkXiiw0ksuAGyj/view?usp=sharing) |
-| 📜 **หลักสูตร Idea Canvas** | [ดูใบเซอร์](https://drive.google.com/file/d/1VO7bLVweCg8K5fEAqLsBxjF0bMC_0PcG/view?usp=sharing) |
-| 📜 **หลักสูตร Python Programming for AI & Data** | [ดูใบเซอร์](https://drive.google.com/file/d/1nvJI8LMDRTArNMTagr7xZaBXrOkEB8Cm/view?usp=sharing) |
-
 **Tools & Hardware**
 <p align="left">
   <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer">
@@ -63,6 +49,19 @@
   </a>
 </p>
 
+### 🏆 Certificates
+
+| หลักสูตร | ใบเซอร์ |
+| :--- | :--- |
+| 📜 **หลักสูตร Microcontroller** | [ดูใบเซอร์](https://drive.google.com/file/d/19xeVmTZB5o50pqWMeMkyhxLuthCADl6r/view?usp=sharing) |
+| 📜 **หลักสูตร Microcontroller (Arduino UNO Q AIoT&EdgeAI)** | [ดูใบเซอร์](https://drive.google.com/file/d/1Mi4hvMSjbiigj-UEJXCqVpp0ostf6nIA/view?usp=sharing) |
+| 📜 **หลักสูตร AI&Data Analytics (Machine Learning)** | [ดูใบเซอร์](https://drive.google.com/file/d/1s2OEs4JEidb3IFu72rA9YByOF3FuXKHh/view?usp=sharing) |
+| 📜 **หลักสูตร Engineering Fundamentale 1 (Flotronics)** | [ดูใบเซอร์](https://drive.google.com/file/d/1eJC60QXifyZbeYAD3L0yzhHR-iOE-6Ob/view?usp=sharing) |
+| 📜 **หลักสูตร Programming with C/C++** | [ดูใบเซอร์](https://drive.google.com/file/d/1BKoXVito-woXBTH_0qCkXiiw0ksuAGyj/view?usp=sharing) |
+| 📜 **หลักสูตร Idea Canvas** | [ดูใบเซอร์](https://drive.google.com/file/d/1VO7bLVweCg8K5fEAqLsBxjF0bMC_0PcG/view?usp=sharing) |
+| 📜 **หลักสูตร Python Programming for AI & Data** | [ดูใบเซอร์](https://drive.google.com/file/d/1nvJI8LMDRTArNMTagr7xZaBXrOkEB8Cm/view?usp=sharing) |
+
+
 ### 📬 Connect With Me
 
 <p align="left">
@@ -71,14 +70,6 @@
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" />
       <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" />
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://www.facebook.com/T'abxs Jnd" target="_blank" rel="noreferrer">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" />
-      <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" width="32" height="32" alt="Facebook" title="Facebook" />
     </picture>
   </a>
 </p>
