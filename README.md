@@ -1,7 +1,7 @@
 # Hi <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="30px"> I'm Tabis Jandee
 
 <p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Prompt&weight=600&size=20&duration=3000&pause=1000&color=0891B2&width=500&lines=IT+Student+%40Krabi+Technical+College;Web+Developer+%26+UI%2FUX+Designer;IT+Support+%26+Network+Basics;Frontend+%26+Backend+Learner" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Prompt&weight=600&size=20&duration=3000&pause=1000&color=0891B2&width=500&lines=IT+Student+%40Krabi+Technical+College" alt="Typing SVG" />
 </p>
 
 > *"Passionate about technology, web development, UI/UX design, and practical IT solutions."*
@@ -12,20 +12,9 @@
 - 📍 **Location:** Krabi, Thailand
 - 🎯 **Focus Areas:** Web Development (Frontend & Backend), UI/UX Design, IT Support & Network Basics
 - ⚙️ **Currently Learning:** PHP / MySQL, Python, C++, HTML5/CSS3, JavaScript, Git
-- ✉️ **Contact:** ig : mribxs._y 
+- ✉️ **Contact:** ig : rxinn._ey 
 
----
 
-### 💼 Featured Projects & Experience
-
-| Project / Work | Description | Tech & Tools Used |
-| :--- | :--- | :--- |
-| 🌐 **Personal CV Website** | เว็บไซต์ประวัติส่วนตัวแบบ Responsive รองรับการใช้งานทุกหน้าจอ พร้อมระบบสลับ Dark/Light Mode | HTML5, CSS3, JavaScript |
-| 📱 **Student Schedule UI Design** | โครงร่างและดีไซน์ต้นแบบแอปพลิเคชันตารางเรียนสำหรับนักเรียน | Figma, UX/UI Design |
-| 🗄️ **Student Management System** | ระบบจัดเก็บข้อมูลและจัดการนักเรียนเบื้องต้น (CRUD Web Application) | PHP, MySQL, HTML/CSS |
-| 🛠️ **IT Support & Web Assistant** | ผู้ช่วยดูแลระบบไอที ซ่อมบำรุงคอมพิวเตอร์ และพัฒนา Landing Page ร้านค้าชุมชน | Hardware, Networking, HTML/CSS |
-
----
 
 ### 🛠️ Tech Stack & Tools
 
@@ -67,15 +56,6 @@
     <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" />
   </a>
 </p>
-
----
-
-### 📜 Certifications & Training
-- 🏅 **Google IT Support Professional Certificate** — Coursera / Google
-- 🏅 **Google UX Design Certificate** — Coursera / Google
-- 🏅 **Responsive Web Design Certification** — freeCodeCamp
-
----
 
 ### 📬 Connect With Me
 
