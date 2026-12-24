@@ -12,33 +12,25 @@
 - 📍 **Location:** Krabi, Thailand
 - 🎯 **Focus Areas:** Web Development (Frontend & Backend), UI/UX Design, IT Support & Network Basics
 - ⚙️ **Currently Learning:** PHP / MySQL, Python, C++, HTML5/CSS3, JavaScript, Git
-- ✉️ **Contact:** ig : rxinn._ey 
+- ✉️ **Contact:** ig : rxinn._ey
+- 🏫 **ประวัติการศึกษา:** มัธยมต้น ม.1-3 โรงเรียนหนองทะเลวิทยา,ปัจจุบันกำลังศึกษาอยู่ที่ วิทยาลัยเทคนิคกระบี่
 
 
 
-### 🛠️ Tech Stack & Tools
+### 🛠️ Tech Stack & Skills (พื้นฐาน)
 
-**Languages & Web Development**
+
 <p align="left">
-  <a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" />
-  </a>
-  <a href="https://www.w3.org/Style/CSS/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" alt="CSS3" title="CSS3" width="36" height="36" />
-  </a>
-  <a href="https://www.php.net/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/php-colored.svg" alt="PHP" title="PHP" width="36" height="36" />
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" alt="MySQL" title="MySQL" width="36" height="36" />
-  </a>
-  <a href="https://www.python.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" alt="Python" title="Python" width="36" height="36" />
-  </a>
-  <a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" alt="C++" title="C++" width="36" height="36" />
-  </a>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
 </p>
+
+
 
 **Design & Creative**
 <p align="left">
@@ -46,6 +38,20 @@
     <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" alt="Figma" title="Figma" width="36" height="36" />
   </a>
 </p>
+
+### 🏆 Certificates
+
+
+<!-- แบบที่ 1: รายการข้อความ + ลิงก์ดูใบเซอร์ -->
+| หลักสูตร | ใบเซอร์ |
+| :--- | :--- |
+| 📜 **หลักสูตร Microcontroller** | [ดูใบเซอร์](https://drive.google.com/file/d/19xeVmTZB5o50pqWMeMkyhxLuthCADl6r/view?usp=sharing) |
+| 📜 **หลักสูตร Microcontroller (Arduino UNO Q AIoT&EdgeAI)** | [ดูใบเซอร์](https://drive.google.com/file/d/1Mi4hvMSjbiigj-UEJXCqVpp0ostf6nIA/view?usp=sharing) |
+| 📜 **หลักสูตร AI&Data Analytics (Machine Learning)** | [ดูใบเซอร์](https://drive.google.com/file/d/1s2OEs4JEidb3IFu72rA9YByOF3FuXKHh/view?usp=sharing) |
+| 📜 **หลักสูตร Engineering Fundamentale 1 (Flotronics)** | [ดูใบเซอร์](https://drive.google.com/file/d/1eJC60QXifyZbeYAD3L0yzhHR-iOE-6Ob/view?usp=sharing) |
+| 📜 **หลักสูตร Programming with C/C++** | [ดูใบเซอร์](https://drive.google.com/file/d/1BKoXVito-woXBTH_0qCkXiiw0ksuAGyj/view?usp=sharing) |
+| 📜 **หลักสูตร Idea Canvas** | [ดูใบเซอร์](https://drive.google.com/file/d/1VO7bLVweCg8K5fEAqLsBxjF0bMC_0PcG/view?usp=sharing) |
+| 📜 **หลักสูตร Python Programming for AI & Data** | [ดูใบเซอร์](https://drive.google.com/file/d/1nvJI8LMDRTArNMTagr7xZaBXrOkEB8Cm/view?usp=sharing) |
 
 **Tools & Hardware**
 <p align="left">
